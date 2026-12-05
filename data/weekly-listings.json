@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T09:43:42+08:00",
+  "generated_at": "2026-12-05T01:43:40.011Z",
   "source": "台北兩房房價追蹤",
   "status": "published",
-  "description": "2026-11-25 六來源定向搜尋，未完成全面掃描；永慶賓士庭院單戶頁可讀，1998萬、主建16.40坪，通勤及原始格局待核實。",
+  "description": "2026-12-05 定向搜尋未完成全面掃描；賓士庭院刊登頁仍顯示1998萬；新增農安街研究線索，原始格局及通勤待核實。",
   "properties": [
     {
       "title": "賓士庭院管理二房",
@@ -12,7 +12,7 @@
       "area": 16.4,
       "rooms": 2,
       "status": "active",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-05"
     }
   ],
   "discovery": {
@@ -54,8 +54,6 @@
       "research": null,
       "excluded": null,
       "formal_qualified": 0
-    },
-    "source_breakdown": {},
-    "exclusion_reasons": {}
+    }
   }
 }
