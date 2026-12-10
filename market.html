@@ -57,7 +57,7 @@ main{max-width:1100px;margin:auto;padding:25px 18px 70px}.intro{background:white
 <div class="stat"><small>預算 2,000 萬內</small><strong id="budget">—</strong></div>
 <div class="stat"><small>主建 ≥ 15 坪</small><strong id="area">—</strong></div>
 </div>
-<section class="intro" aria-label="待驗證研究清單" id="research-section"><h2>研究候選 <span id="research-count" style="font-size:16px;color:#58776d">讀取中…</span></h2><p>每日發現的新房源會直接列在這裡；未核實住宅入口、原始合法格局及早上通勤前，均不是正式合格推薦。與下方公開觀察房源可能重複，請以單戶連結辨識。</p><div id="research-list" class="research-cards">讀取研究清單…</div><p class="status" id="research-updated"></p></section>
+<section class="intro" aria-label="待驗證研究清單" id="research-section"><h2>研究候選 <span id="research-count" style="font-size:16px;color:#58776d">讀取中…</span></h2><p>這裡只列仍待核實的研究物件，不是正式合格推薦。失效連結與已下架物件不計入候選；下方公開觀察房源可能與本區重複。</p><div id="research-list" class="research-cards">讀取研究清單…</div><p class="status" id="research-updated"></p><details id="research-archive" hidden><summary id="research-archive-summary"></summary><ul id="research-archive-list"></ul></details></section>
 <div class="toolbar">
 <input id="q" type="search" aria-label="搜尋案名" placeholder="搜尋案名">
 <select id="price" aria-label="預算"><option value="">不限價格</option><option value="1700">1,700 萬內</option><option value="2000">2,000 萬內</option></select>
@@ -221,19 +221,28 @@ async function loadSourcesAndResearch(){
  try{
   const r=await fetch('./data/research-listings.json',{cache:'no-store'});if(!r.ok)throw Error('research');
   const data=await r.json(),root=el('research-list');root.replaceChildren();
-  const rows=Array.isArray(data.items)?data.items:[];
-  el('research-count').textContent=rows.length+' 筆';el('research-updated').textContent='研究資料更新：'+text(data.generated_at,25);if(!rows.length){root.textContent='目前尚無完成單戶連結核實的研究紀錄；不代表今天搜尋結果為零。';return}
+  const items=Array.isArray(data.items)?data.items.filter(Boolean):[];
+  const inactive=new Set(['excluded','delisted','link_unavailable']);
+  const rows=items.filter(item=>!inactive.has(item.status));
+  const archived=items.filter(item=>item.status==='delisted'||item.status==='link_unavailable');
+  const archiveList=el('research-archive-list');archiveList.replaceChildren();
+  el('research-archive').hidden=!archived.length;
+  el('research-archive-summary').textContent='失效連結／已下架（'+archived.length+' 筆）';
+  for(const item of archived){
+   const li=document.createElement('li');li.textContent=text(item.title,130)+'｜'+(item.status==='delisted'?'已下架':'原始連結失效')+'｜最近查核：'+(item.checkedAt||'未提供');archiveList.append(li)
+  }
+  el('research-count').textContent=rows.length+' 筆';el('research-updated').textContent='研究資料更新：'+text(data.generated_at,25);if(!rows.length){root.textContent='目前沒有待核實的研究物件；不代表今天搜尋結果為零。';return}
   for(const item of rows.slice(0,100)){
    const block=document.createElement('div');block.className='research-card';
    const title=document.createElement('strong');title.textContent=text(item.title,130);block.append(title);
    const reason=document.createElement('p');reason.textContent='來源：'+text(item.source,45)+'｜'+(item.status==='needs_commute'?'通勤待驗證':item.status==='needs_layout'?'原始格局待驗證':item.status==='needs_main_area'?'主建坪數待驗證':item.status==='needs_identity'?'房屋身份待驗證':item.status==='excluded'?'已排除':item.status==='delisted'?'已下架':'資料待驗證')+'｜'+(Array.isArray(item.reasons)?item.reasons.join('、'):'未提供')+'｜最近查核：'+(item.checkedAt||'未提供');block.append(reason);
    const link=typeof item.url==='string'?item.url:'';
-   if(/^https:\/\//.test(link)&&new URL(link).protocol==='https:'){
+   if(URL.canParse(link)&&new URL(link).protocol==='https:'){
     const a=document.createElement('a');a.href=link;a.target='_blank';a.rel='noopener noreferrer';a.textContent='開啟房屋原始頁';block.append(a)
    }
    root.append(block)
   }
- }catch{el('research-count').textContent='無法讀取';el('research-list').textContent='研究清單暫時無法取得'}
+ }catch{el('research-archive').hidden=true;el('research-updated').textContent='';el('research-count').textContent='無法讀取';el('research-list').textContent='研究清單暫時無法取得'}
 }
 async function load(){
  el('reload').disabled=true;el('status').textContent='正在讀取雲端資料…';el('status').className='status';
