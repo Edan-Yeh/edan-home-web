@@ -48,35 +48,33 @@ main{max-width:1100px;margin:auto;padding:25px 18px 70px}.intro{background:white
  .notice{padding:15px;line-height:1.7}
 }
 
-.commute-brief{margin:12px 0;padding:12px;background:#eff7f4;border:1px solid #d5e9e1;border-radius:11px;font-size:13px;line-height:1.6}.commute-brief p{margin:5px 0;color:#557067}.commute-brief details{margin-top:9px}.commute-brief summary{cursor:pointer;color:#115e56;font-weight:650}.commute-brief ol{padding-left:20px;overflow-wrap:anywhere}.commute-brief li{margin:9px 0}.commute-brief a{color:#126a5f;margin-left:5px}.commute-audit{margin-top:8px;padding:9px 10px;background:white;border:1px solid #dce9e3;border-radius:8px}.commute-audit ul{margin:7px 0 4px;padding-left:19px}.commute-audit li{margin:3px 0;line-height:1.5}.commute-audit p{font-size:12px}.source-tags{display:flex;gap:8px;flex-wrap:wrap}.source-tags a{font-size:13px;display:inline-block;padding:9px 12px;background:#eef7f3;border-radius:9px;color:#116958;text-decoration:none}.discovery-day{padding:12px 0;border-bottom:1px solid #dce9e4}.research-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.research-cards .research-card{padding:15px;border:1px solid #dbe8e2;border-radius:12px;background:#f8fbf9;min-width:0}.research-card strong{display:block;line-height:1.5}.research-card p{margin:9px 0;color:#536d65;font-size:13px;line-height:1.6}.research-card a{display:inline-block;padding:8px 0;color:#106f62;font-weight:650}@media(max-width:650px){.research-cards{grid-template-columns:1fr}}.discovery-day p{margin:5px 0;font-size:13px;color:#56736c}.discovery-day a{font-size:13px;color:#116958}</style></head><body>
-<header><h1>⌂ Edan Home Tracker｜最新公開房源</h1><p>Supabase 雲端主資料庫 · 不需登入、不需開啟電腦、任何裝置都能查看</p></header>
-<main>
-<section class="intro"><strong>研究觀察房源（非正式通勤合格推薦）</strong><p>這裡直接讀取 Supabase 雲端主資料庫中已發布、且有來源連結的候選房屋。更新時間取自排程資料，不代表所有物件此刻仍有出售。</p><a class="back" href="./index.html">前往私人房屋工作台（需登入）</a></section>
-<div class="stats">
-<div class="stat"><small>公開候選</small><strong id="count">—</strong></div>
-<div class="stat"><small>預算 2,000 萬內</small><strong id="budget">—</strong></div>
-<div class="stat"><small>主建 ≥ 15 坪</small><strong id="area">—</strong></div>
-</div>
-<section class="intro" aria-label="待驗證研究清單" id="research-section"><h2>研究候選 <span id="research-count" style="font-size:16px;color:#58776d">讀取中…</span></h2><p>這裡只列仍待核實的研究物件，不是正式合格推薦。失效連結與已下架物件不計入候選；下方公開觀察房源可能與本區重複。</p><div id="research-list" class="research-cards">讀取研究清單…</div><p class="status" id="research-updated"></p><details id="research-archive" hidden><summary id="research-archive-summary"></summary><ul id="research-archive-list"></ul></details></section>
+.commute-brief{margin:12px 0;padding:12px;background:#eff7f4;border:1px solid #d5e9e1;border-radius:11px;font-size:13px;line-height:1.6}.commute-brief p{margin:5px 0;color:#557067}.commute-brief details{margin-top:9px}.commute-brief summary{cursor:pointer;color:#115e56;font-weight:650}.commute-brief ol{padding-left:20px;overflow-wrap:anywhere}.commute-brief li{margin:9px 0}.commute-brief a{color:#126a5f;margin-left:5px}.commute-audit{margin-top:8px;padding:9px 10px;background:white;border:1px solid #dce9e3;border-radius:8px}.commute-audit ul{margin:7px 0 4px;padding-left:19px}.commute-audit li{margin:3px 0;line-height:1.5}.commute-audit p{font-size:12px}.source-tags{display:flex;gap:8px;flex-wrap:wrap}.source-tags a{font-size:13px;display:inline-block;padding:9px 12px;background:#eef7f3;border-radius:9px;color:#116958;text-decoration:none}.discovery-day{padding:12px 0;border-bottom:1px solid #dce9e4}.research-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.research-cards .research-card{padding:15px;border:1px solid #dbe8e2;border-radius:12px;background:#f8fbf9;min-width:0}.research-card strong{display:block;line-height:1.5}.research-card p{margin:9px 0;color:#536d65;font-size:13px;line-height:1.6}.research-card a{display:inline-block;padding:8px 0;color:#106f62;font-weight:650}@media(max-width:650px){.research-cards{grid-template-columns:1fr}}.discovery-day p{margin:5px 0;font-size:13px;color:#56736c}.discovery-day a{font-size:13px;color:#116958}.market-header{padding-block:16px}.market-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.market-heading a{flex:none;color:#fff;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}.market-header #status{font-size:12px;opacity:1;margin-top:3px}.market-header .error{color:#ffd6d6}.market-summary{opacity:1}.market-caveat{font-size:13px;color:#536d65;margin:4px 0}.market-log summary,.commute-brief summary{cursor:pointer;min-height:44px;align-content:center}.market-log .intro{margin:16px 0 0}.market-log .stats{grid-template-columns:repeat(2,minmax(0,1fr))}#public-title{margin:0;font-size:19px}#research-section{margin-top:22px}.listing-facts{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}.listing-facts .meta{margin:0}.card .listing-source{margin-top:6px}@media(max-width:700px){.market-heading h1{font-size:17px}.market-heading a{font-size:13px}.market-header{padding:10px 14px}.toolbar{margin:8px 0}.toolbar select{font-size:16px}.toolbar button{grid-column:auto}.card .listing-source{min-height:44px}} </style></head><body>
+<header class="market-header"><div class="market-heading"><h1>Edan Home Tracker｜公開房源</h1><a href="./index.html">私人工作台</a></div><p class="market-summary">公開 <strong id="count">—</strong> · 研究 <strong id="research-count">—</strong></p><p id="status" role="status">正在讀取公開房源…</p></header>
+<main><section aria-labelledby="public-title"><h2 id="public-title">公開候選</h2><p class="market-caveat">供比較，不代表格局或通勤已符合條件。</p>
 <div class="toolbar">
 <input id="q" type="search" aria-label="搜尋案名" placeholder="搜尋案名">
 <select id="price" aria-label="預算"><option value="">不限價格</option><option value="1700">1,700 萬內</option><option value="2000">2,000 萬內</option></select>
 <select id="space" aria-label="主建物面積"><option value="">不限坪數</option><option value="15">主建物至少 15 坪</option></select><select id="commute-filter" aria-label="通勤證據狀態"><option value="">全部通勤狀態</option><option value="pending">通勤證據待補</option><option value="documented">路線資料已整理</option><option value="over">已有路線超過 60 分鐘</option></select>
 <button id="reload" type="button">重新取得雲端資料</button>
 </div>
-<p class="status" id="status" role="status">正在讀取已發布的公開房源…</p>
-<div class="cards" id="cards"></div>
+<div class="cards" id="cards"></div></section>
+<section class="intro" aria-label="待驗證研究清單" id="research-section"><h2>研究候選</h2><p>這裡只列仍待核實的研究物件，不是正式合格推薦。失效連結與已下架物件不計入候選；與上方公開候選可能重複，兩區筆數不相加。</p><div id="research-list" class="research-cards">讀取研究清單…</div><p class="status" id="research-updated"></p><details id="research-archive" hidden><summary id="research-archive-summary"></summary><ul id="research-archive-list"></ul></details></section>
+
 <section class="intro" style="margin-top:24px"><h2>最新房源異動</h2><p>自動記錄新上架、降價、漲價及從本期公開候選清單移除的物件。<strong>從候選清單移除不等於已成交</strong>，若來源驗證逾期也會移出。</p><div id="events" class="listing-events">讀取雲端異動紀錄中…</div></section>
+<details class="intro market-log"><summary>資料更新紀錄與搜尋來源</summary><div class="stats">
+<div class="stat"><small>預算 2,000 萬內</small><strong id="budget">—</strong></div>
+<div class="stat"><small>主建 ≥ 15 坪</small><strong id="area">—</strong></div>
+</div>
 <section class="intro" style="margin-top:24px" aria-label="每日發布驗收"><h2>每日搜尋與發布驗收</h2><p>分開檢查搜尋紀錄、GitHub 當日發布、Supabase 同步結果。沒有執行證據不會顯示成功。</p><div id="publication-audit" class="status">讀取最新驗收紀錄…</div></section>
 <section class="intro" aria-label="每日房源發現率"><h2>每日房源發現率</h2><p>發現 → 去重 → 研究候選 → 排除 → 正式合格。沒有上報的天數以「未回報」表示，不以零筆代替。</p><div id="discovery-report" class="status">讀取發現率紀錄…</div></section>
 <section class="intro" aria-label="多房仲來源"><h2>已納入搜尋來源</h2><div id="source-list" class="source-tags">讀取來源清單…</div><p>新來源先用於研究發現，單戶身份、面積、合法格局及早上通勤完整證據通過後，才可列為正式合格。</p></section>
-
+</details>
 <div class="notice">本頁為公開房源研究資料，沒有私人看屋備註、評分、人工排除、帳號或解密密碼。屋況、格局合法性、漏水、噪音及到基隆孝二分公司的尖峰門到門通勤，未有可靠證據時一律待確認。登入私人工作台才能查看及編輯個人紀錄。</div>
 </main>
 <script>
 'use strict';
 const el=id=>document.getElementById(id);
-let houses=[];
+let houses=[], publicReady=false;
 const number=v=>v!==null&&v!==undefined&&v!==''&&Number.isFinite(Number(v))?Number(v):null;
 const text=(v,max=140)=>typeof v==='string'?v.slice(0,max):'';
 function valid(row){
@@ -85,8 +83,9 @@ function valid(row){
  return Number.isFinite(date)&&Date.now()-date<35*86400000&&date<=Date.now()+86400000;
 }
 function render(){
+ if(!publicReady)return;
  const q=el('q').value.trim().toLowerCase(),max=number(el('price').value),minArea=number(el('space').value);
- el('count').textContent=houses.length;
+ el('count').textContent=houses.length+' 筆';
  el('budget').textContent=houses.filter(x=>number(x.price)!==null&&number(x.price)<=2000).length;
  el('area').textContent=houses.filter(x=>number(x.area)!==null&&number(x.area)>=15).length;
  const routeFilter=el('commute-filter').value;
@@ -96,15 +95,15 @@ function render(){
  for(const item of filtered){
   const card=document.createElement('article');card.className='card';
   const h=document.createElement('h2');h.textContent=item.title;card.append(h);
-  const price=document.createElement('div');price.className='price';price.textContent=number(item.price)===null?'價格待查核':number(item.price).toLocaleString('zh-TW')+' 萬';card.append(price);
+  const price=document.createElement('div');price.className='price';price.textContent=number(item.price)===null?'價格待查核':number(item.price).toLocaleString('zh-TW')+' 萬';const facts=document.createElement("div");facts.className="listing-facts";facts.append(price);card.append(facts);
   const row=document.createElement('div');row.className='meta';
   for(const label of [number(item.rooms)===null?'房數待查核':item.rooms+' 房',number(item.area)===null?'主建坪待查核':'主建 '+item.area+' 坪']){const span=document.createElement('span');span.textContent=label;row.append(span)}
-  card.append(row);
+  facts.append(row);
   const verified=document.createElement('p');verified.textContent='來源最近確認日：'+text(item.verifiedAt,10)+' · 格局、屋況另需驗證';card.append(verified);
-  const commute=document.createElement('div');commute.className='commute-brief';
+  const commute=document.createElement('details');commute.className='commute-brief';
   const status=item.commuteStatus||'pending',minutes=number(item.commuteMinutes);
   const name=status==='documented_ideal'?'路線資料顯示 40 分鐘內':status==='documented_acceptable'?'路線資料顯示 41–60 分鐘':status==='documented_over_limit'?'路線資料超過 60 分鐘':'早上通勤待驗證';
-  const label=document.createElement('strong');label.textContent='🚍 '+name+(minutes===null?'':' · '+minutes+' 分鐘');commute.append(label);
+  const label=document.createElement('summary');label.textContent=name+(status==='pending'||minutes===null?'':' · '+minutes+' 分鐘')+' · 查看查核細節';commute.append(label);
   const caveat=document.createElement('p');caveat.textContent='已收錄的路線資料不代表經官方 API 確認站牌或班次；獨立查證之前一律不是正式通勤合格。';commute.append(caveat);
   const audit=item.commuteAudit||{};
   const auditNote=document.createElement('div');auditNote.className='commute-audit';
@@ -138,7 +137,7 @@ function render(){
     commute.append(detail);
   }
   card.append(commute);
-  const link=document.createElement('a');link.textContent='查看原始房源';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';card.append(link);
+  const link=document.createElement('a');link.className='listing-source';link.textContent='查看原始房源';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';card.append(link);
   root.append(card);
  }
 }
@@ -247,10 +246,11 @@ async function loadSourcesAndResearch(){
 async function load(){
  el('reload').disabled=true;el('status').textContent='正在讀取雲端資料…';el('status').className='status';
  try{
-  houses=await loadSupabase();render();await loadEvents();await Promise.allSettled([loadDiscoveryAndAudit(),loadSourcesAndResearch()]);
-  const stamp=houses.length&&houses[0].publishedAt?new Date(houses[0].publishedAt).toLocaleString('zh-TW'):'尚未發布資料';
-  el('status').textContent='Supabase 雲端資料庫｜最近排程發布：'+stamp+'｜公開候選 '+houses.length+' 筆｜不用登入或解鎖';
- }catch(e){el('status').className='status error';el('status').textContent='無法取得已發布資料：'+e.message+'。研究候選仍可獨立讀取；私人清單不受影響。';await Promise.allSettled([loadSourcesAndResearch(),loadDiscoveryAndAudit()])}
+  houses=await loadSupabase();publicReady=true;render();
+  const times=houses.map(h=>Date.parse(h.publishedAt)).filter(Number.isFinite);
+  el('status').textContent=times.length?'公開資料發布：'+new Date(Math.max(...times)).toLocaleString('zh-TW',{timeZone:'Asia/Taipei'})+'（台北）':'目前沒有已發布的候選房源';
+  await Promise.allSettled([loadEvents(),loadDiscoveryAndAudit(),loadSourcesAndResearch()]);
+ }catch(e){houses=[];publicReady=false;el('cards').replaceChildren();el('count').textContent='無法讀取';el('budget').textContent='—';el('area').textContent='—';el('status').className='status error';el('status').textContent='無法取得已發布資料：'+e.message+'。研究候選仍可獨立讀取；私人清單不受影響。';await Promise.allSettled([loadSourcesAndResearch(),loadDiscoveryAndAudit()])}
  finally{el('reload').disabled=false}
 }
 for(const id of ['q','price','space','commute-filter'])el(id).addEventListener('input',render);
