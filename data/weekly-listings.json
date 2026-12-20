@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T09:44:01+08:00",
+  "generated_at": "2026-12-20T09:14:11+08:00",
   "source": "台北兩房房價追蹤",
   "status": "published",
-  "description": "2026-12-07 部分搜尋；賓士庭院1998萬及農安街1680萬刊登價格未變，通勤與原始格局待核實。未完成全面逐筆清點。",
+  "description": "2026-12-20 部分查核：賓士庭院來源快取過舊，保留原 verifiedAt；信義農安街1680萬未變。未完成全站清點。",
   "properties": [
     {
       "title": "賓士庭院管理二房",
@@ -53,7 +53,7 @@
       "duplicates": null,
       "research": null,
       "excluded": null,
-      "formal_qualified": 0
+      "formal_qualified": null
     }
   }
 }
