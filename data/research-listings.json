@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T09:14:08+08:00",
-  "description": "2026-12-21 部分查核：金山惠安大樓跨住商與591刊登之社區、樓層、坪數、價格及仲介一致，合併研究；其餘保留歷史查核日期。",
+  "generated_at": "2026-12-22T09:14:09+08:00",
+  "description": "2026-12-22 部分查核：新增三筆主建待查或不足之研究／排除紀錄；既有資料保留，未完成全面搜尋。",
   "items": [
     {
       "title": "賓士庭院管理二房",
@@ -13,7 +13,7 @@
         "缺平日指定站班次與門到門通勤證據",
         "原始合法兩房待核實"
       ],
-      "checkedAt": "2026-12-21"
+      "checkedAt": "2026-12-22"
     },
     {
       "title": "鳳鳴大樓｜雙連晶華邊間兩房",
@@ -142,6 +142,38 @@
         "售況、原始格局、入口及通勤待核實"
       ],
       "checkedAt": "2026-12-21"
+    },
+    {
+      "title": "南京珍珠公寓大廈｜低總價電梯兩房",
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21237253.html",
+      "status": "needs_main_area",
+      "reasons": [
+        "搜尋索引1880萬、權狀16.64坪、4/11樓；主建未核實",
+        "原始格局、入口、屋況及通勤待查"
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "title": "皇宮大樓｜中山明亮歐風電梯兩房",
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/20974561.html",
+      "status": "needs_main_area",
+      "reasons": [
+        "搜尋索引1588萬、權狀15.65坪、3/11樓；主建未核實",
+        "原始格局、入口、屋況及通勤待查"
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "title": "松江路邊間電梯兩房",
+      "source": "sinyi",
+      "url": "https://sinyi.com.tw/buy/house/0082FC?breadcrumb=list",
+      "status": "excluded",
+      "reasons": [
+        "主建加陽台合計12.9坪，主建不足15坪"
+      ],
+      "checkedAt": "2026-12-22"
     }
   ]
 }
